@@ -67,3 +67,4 @@ SNES - Nintendo Classics                           | SNES 经典合集
 Game Boy - Nintendo Classics                       | Game Boy 经典合集
 Game Boy Advance - Nintendo Classics               | GBA 经典合集
 DRAGON BALL FighterZ                               | 龙珠 斗士Z
+Mario Kart World                                   | 马力欧赛车 世界
